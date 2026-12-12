@@ -1,0 +1,48 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install ruff
+      - run: ruff check src app tests
+
+  test:
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - name: Install (CPU torch + light deps)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-ci.txt
+      - name: Unit + API tests
+        run: pytest -q
+      - name: Smoke pipeline (offline, synthetic data, hashing encoder)
+        run: |
+          pip install umap-learn matplotlib mlflow-skinny
+          pip install -e .
+          python -m voices.cli all --config configs/smoke.yaml
+
+  build:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image (encoder not pre-downloaded to keep CI fast)
+        run: docker build --build-arg PRELOAD=0 -t voices-router:${{ github.sha }} .
+      - name: Container starts and the model loads
+        run: |
+          docker run -d -p 8000:8000 --name api voices-router:${{ github.sha }}
+          for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 2; done
+          curl -sf localhost:8000/health
