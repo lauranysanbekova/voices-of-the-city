@@ -123,3 +123,28 @@ Every trained model is an immutable file, `models/router_vN.joblib`. `models/CUR
 ## AI use
 
 See `AI_USAGE.md`.
+
+## Key results
+
+**Stage 1 — language or topic?** English-only encoder: clusters follow language (NMI 0.665 with language vs 0.169 with topic). Multilingual encoder: clusters follow topic (0.452 vs 0.116).
+
+![Projections](results/figures/s1_projections_language_vs_topic.png)
+![NMI language vs topic](results/figures/s1_nmi_language_vs_topic.png)
+![Null model](results/figures/s1_null_model.png)
+
+**Stage 2 — generative models.**
+
+![VAE beta sweep](results/figures/s2_vae_beta_sweep.png)
+![VAE vs GAN](results/figures/s2_vae_vs_gan.png)
+
+**Stage 3 — routing accuracy per language and mitigation.**
+
+![Per-language accuracy](results/figures/s3_per_language_accuracy.png)
+![Trade-off curve](results/figures/s3_tradeoff_curve.png)
+![Intersectional](results/figures/s3_intersectional.png)
+
+**Stage 4 — drift monitoring.**
+
+![Drift](results/figures/s4_drift.png)
+
+All figures: `results/figures/`. Full walkthrough with outputs: `notebooks/voices_of_the_city.ipynb`.
