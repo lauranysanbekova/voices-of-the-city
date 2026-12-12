@@ -1,0 +1,229 @@
+{
+  "model_version": "v1",
+  "control": {
+    "psi_confidence": 0.03158548889159708,
+    "psi_pc1": 0.08700589468733262,
+    "psi_topic_mix": 1.5032344827110318,
+    "psi_language_mix": 0.008383740884776841,
+    "ks_confidence": {
+      "statistic": 0.059599995613098145,
+      "p_value": 0.0002772090374492109
+    },
+    "ks_pc1": {
+      "statistic": 0.07919999957084656,
+      "p_value": 3.0536975259565224e-07
+    },
+    "mean_confidence": 0.5869059562683105,
+    "share_low_confidence": 0.414,
+    "alert": true,
+    "accuracy": 0.694
+  },
+  "new_topic": {
+    "psi_confidence": 0.036369938822761544,
+    "psi_pc1": 0.09942024024449568,
+    "psi_topic_mix": 1.8697403559941441,
+    "psi_language_mix": 0.008005759282806826,
+    "ks_confidence": {
+      "statistic": 0.06014752388000488,
+      "p_value": 0.00024827441666275263
+    },
+    "ks_pc1": {
+      "statistic": 0.08317048847675323,
+      "p_value": 6.93588546596402e-08
+    },
+    "mean_confidence": 0.6696641445159912,
+    "share_low_confidence": 0.3228,
+    "alert": true,
+    "topic": "cooking",
+    "share_of_stream": 0.022,
+    "mean_conf_on_new_topic": 0.39172419905662537,
+    "mean_conf_on_known_topics": 0.6759163737297058
+  },
+  "slang_timeline": [
+    {
+      "window": 0,
+      "slang_share": 0.0,
+      "psi_confidence": 0.03158548889159708,
+      "psi_pc1": 0.08700589468733262,
+      "psi_topic_mix": 1.5032344827110318,
+      "psi_language_mix": 0.008383740884776841,
+      "mean_confidence": 0.5869059562683105,
+      "share_low_confidence": 0.414,
+      "alert": true,
+      "ks_pc1_p": 3.0536975259565224e-07,
+      "accuracy": 0.694
+    },
+    {
+      "window": 1,
+      "slang_share": 0.1111111111111111,
+      "psi_confidence": 0.04362214260759986,
+      "psi_pc1": 0.10602433981722505,
+      "psi_topic_mix": 1.4165464601433049,
+      "psi_language_mix": 0.006702973918954991,
+      "mean_confidence": 0.5702168941497803,
+      "share_low_confidence": 0.44,
+      "alert": true,
+      "ks_pc1_p": 2.617441374752616e-09,
+      "accuracy": 0.6696
+    },
+    {
+      "window": 2,
+      "slang_share": 0.2222222222222222,
+      "psi_confidence": 0.05984246962763856,
+      "psi_pc1": 0.13769565777700182,
+      "psi_topic_mix": 1.3588752788742156,
+      "psi_language_mix": 0.020251865487881777,
+      "mean_confidence": 0.5545097589492798,
+      "share_low_confidence": 0.4676,
+      "alert": true,
+      "ks_pc1_p": 7.295273699102055e-15,
+      "accuracy": 0.656
+    },
+    {
+      "window": 3,
+      "slang_share": 0.3333333333333333,
+      "psi_confidence": 0.09257995307890743,
+      "psi_pc1": 0.16598563844398936,
+      "psi_topic_mix": 1.431663492983521,
+      "psi_language_mix": 0.03974337528832549,
+      "mean_confidence": 0.5393967032432556,
+      "share_low_confidence": 0.4912,
+      "alert": true,
+      "ks_pc1_p": 2.763908300417477e-21,
+      "accuracy": 0.6396
+    },
+    {
+      "window": 4,
+      "slang_share": 0.4444444444444444,
+      "psi_confidence": 0.11803106667142378,
+      "psi_pc1": 0.20861291858881673,
+      "psi_topic_mix": 1.3082251559144256,
+      "psi_language_mix": 0.06344629146743058,
+      "mean_confidence": 0.5278154611587524,
+      "share_low_confidence": 0.5044,
+      "alert": true,
+      "ks_pc1_p": 4.8362433084355524e-30,
+      "accuracy": 0.6216
+    },
+    {
+      "window": 5,
+      "slang_share": 0.5555555555555556,
+      "psi_confidence": 0.17604624480227304,
+      "psi_pc1": 0.28483244977110106,
+      "psi_topic_mix": 1.2376380637486948,
+      "psi_language_mix": 0.11528342957952152,
+      "mean_confidence": 0.5084502100944519,
+      "share_low_confidence": 0.5296,
+      "alert": true,
+      "ks_pc1_p": 0.0,
+      "accuracy": 0.602
+    },
+    {
+      "window": 6,
+      "slang_share": 0.6666666666666666,
+      "psi_confidence": 0.2182847080078106,
+      "psi_pc1": 0.32027145433307364,
+      "psi_topic_mix": 1.1892235750134679,
+      "psi_language_mix": 0.13901209924375127,
+      "mean_confidence": 0.4937366247177124,
+      "share_low_confidence": 0.5612,
+      "alert": true,
+      "ks_pc1_p": 0.0,
+      "accuracy": 0.5808
+    },
+    {
+      "window": 7,
+      "slang_share": 0.7777777777777778,
+      "psi_confidence": 0.25992601424225414,
+      "psi_pc1": 0.4285866343382024,
+      "psi_topic_mix": 1.165076910541704,
+      "psi_language_mix": 0.21098063763043576,
+      "mean_confidence": 0.4789523482322693,
+      "share_low_confidence": 0.5872,
+      "alert": true,
+      "ks_pc1_p": 0.0,
+      "accuracy": 0.562
+    },
+    {
+      "window": 8,
+      "slang_share": 0.8888888888888888,
+      "psi_confidence": 0.3447443300700154,
+      "psi_pc1": 0.5399172023626173,
+      "psi_topic_mix": 1.2234220740031752,
+      "psi_language_mix": 0.28053627452414026,
+      "mean_confidence": 0.4616847634315491,
+      "share_low_confidence": 0.6116,
+      "alert": true,
+      "ks_pc1_p": 0.0,
+      "accuracy": 0.5368
+    },
+    {
+      "window": 9,
+      "slang_share": 1.0,
+      "psi_confidence": 0.41228492035912817,
+      "psi_pc1": 0.6463532537281208,
+      "psi_topic_mix": 1.1784684435441108,
+      "psi_language_mix": 0.3446998348368796,
+      "mean_confidence": 0.4473561942577362,
+      "share_low_confidence": 0.6344,
+      "alert": true,
+      "ks_pc1_p": 0.0,
+      "accuracy": 0.5208
+    }
+  ],
+  "slang_examples": [
+    {
+      "original": "وريني اللون الخافت",
+      "slang": "وريني rn اللون الخافت plz"
+    },
+    {
+      "original": "воспроизведи мою любимую песню прошлого года",
+      "slang": "vsprzvdi moyu lybmyu ?? psnyu prshlgo srsly goda"
+    },
+    {
+      "original": "kurban dan herhangi bir şarkı çal",
+      "slang": "kurban dan herhangi bir şarkı asap çal"
+    },
+    {
+      "original": "how many hours distance is between my location and new york",
+      "slang": "how many hours distance is btwn my location and rn new 😅 york"
+    },
+    {
+      "original": "nionyeshe hali ya hewa ya siku ya kesho katika eneo hili",
+      "slang": "nnyshe hali lol ya hewa ya siku ya kesho ?? ktka eneo hili"
+    },
+    {
+      "original": "ذكرني اطبع المستندات الصباح يوم الثلوث",
+      "slang": "pls ذكرني اطبع المستندات الصباح rn يوم الثلوث"
+    },
+    {
+      "original": "розовый это то что нам надо",
+      "slang": "rzvyi 😅 eto to chto nam ?? nado"
+    },
+    {
+      "original": "toplantımı yeniden ayarlayabilir misin",
+      "slang": "tplntımı yeniden pls ayarlayabilir pls misin"
+    }
+  ],
+  "slang_first_alert_window": 0,
+  "concept_drift": {
+    "psi_confidence": 0.03158548889159708,
+    "psi_pc1": 0.08700589468733262,
+    "psi_topic_mix": 1.5032344827110318,
+    "psi_language_mix": 0.008383740884776841,
+    "ks_confidence": {
+      "statistic": 0.059599995613098145,
+      "p_value": 0.0002772090374492109
+    },
+    "ks_pc1": {
+      "statistic": 0.07919999957084656,
+      "p_value": 3.0536975259565224e-07
+    },
+    "mean_confidence": 0.5869059562683105,
+    "share_low_confidence": 0.414,
+    "alert": true,
+    "relabelled": "calendar -> play",
+    "accuracy_old_labels": 0.694,
+    "accuracy_new_labels": 0.5032
+  }
+}

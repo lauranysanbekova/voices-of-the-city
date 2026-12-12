@@ -1,0 +1,9 @@
+encoder,rep,method,silhouette_mean,silhouette_sd,nmi_topic_mean,nmi_topic_sd,nmi_lang_mean,nmi_lang_sd,ari_topic_mean
+monolingual,pca,gmm,0.0651,0.0037,0.148,0.0067,0.6126,0.004,0.0417
+monolingual,pca,kmeans,0.075,0.0032,0.1516,0.0055,0.6115,0.0026,0.0492
+monolingual,umap,gmm,0.4092,0.0436,0.1709,0.0019,0.6636,0.0085,0.0408
+monolingual,umap,kmeans,0.4532,0.0437,0.1685,0.002,0.6651,0.0044,0.0412
+multilingual,pca,gmm,0.0961,0.004,0.4123,0.0062,0.1129,0.0015,0.1706
+multilingual,pca,kmeans,0.1195,0.0037,0.4189,0.0044,0.12,0.0019,0.205
+multilingual,umap,gmm,0.5589,0.0112,0.452,0.0047,0.1134,0.0072,0.2228
+multilingual,umap,kmeans,0.5666,0.0087,0.4524,0.003,0.1155,0.0057,0.2268

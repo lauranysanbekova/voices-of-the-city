@@ -1,0 +1,298 @@
+{
+  "eda": {
+    "n_messages": 20000,
+    "n_languages": 5,
+    "n_topics": 18,
+    "per_split_lang": {
+      "ar": {
+        "test": 1000,
+        "train": 3000
+      },
+      "en": {
+        "test": 1000,
+        "train": 3000
+      },
+      "ru": {
+        "test": 1000,
+        "train": 3000
+      },
+      "sw": {
+        "test": 1000,
+        "train": 3000
+      },
+      "tr": {
+        "test": 1000,
+        "train": 3000
+      }
+    },
+    "words_per_message": {
+      "mean": {
+        "ar": 5.2,
+        "en": 6.8,
+        "ru": 5.81,
+        "sw": 6.37,
+        "tr": 5.42
+      },
+      "50%": {
+        "ar": 5.0,
+        "en": 6.0,
+        "ru": 5.0,
+        "sw": 6.0,
+        "tr": 5.0
+      },
+      "max": {
+        "ar": 20.0,
+        "en": 35.0,
+        "ru": 26.0,
+        "sw": 43.0,
+        "tr": 23.0
+      }
+    },
+    "chars_per_message": {
+      "ar": 26.7,
+      "en": 34.4,
+      "ru": 36.4,
+      "sw": 37.6,
+      "tr": 34.6
+    }
+  },
+  "pca_explained_variance": {
+    "multilingual": 0.7251644134521484,
+    "monolingual": 0.641829252243042
+  },
+  "k_selection": {
+    "pca": {
+      "silhouette": 30,
+      "davies_bouldin": 30,
+      "calinski_harabasz": 4,
+      "gmm_bic": 30,
+      "final_k_median": 30
+    },
+    "umap": {
+      "silhouette": 30,
+      "davies_bouldin": 14,
+      "calinski_harabasz": 30,
+      "gmm_bic": 30,
+      "final_k_median": 30
+    }
+  },
+  "k_final": 30,
+  "n_true_topics": 18,
+  "hdbscan": {
+    "multilingual": {
+      "n_clusters": 38,
+      "noise_share": 0.13554999999999995,
+      "nmi_topic": 0.5100942630183536,
+      "nmi_lang": 0.10641823564416981
+    },
+    "monolingual": {
+      "n_clusters": 23,
+      "noise_share": 0.14675000000000005,
+      "nmi_topic": 0.16285699328374675,
+      "nmi_lang": 0.7692378556290104
+    }
+  },
+  "language_vs_topic": [
+    {
+      "encoder": "monolingual",
+      "rep": "pca",
+      "method": "gmm",
+      "silhouette_mean": 0.0651,
+      "silhouette_sd": 0.0037,
+      "nmi_topic_mean": 0.148,
+      "nmi_topic_sd": 0.0067,
+      "nmi_lang_mean": 0.6126,
+      "nmi_lang_sd": 0.004,
+      "ari_topic_mean": 0.0417
+    },
+    {
+      "encoder": "monolingual",
+      "rep": "pca",
+      "method": "kmeans",
+      "silhouette_mean": 0.075,
+      "silhouette_sd": 0.0032,
+      "nmi_topic_mean": 0.1516,
+      "nmi_topic_sd": 0.0055,
+      "nmi_lang_mean": 0.6115,
+      "nmi_lang_sd": 0.0026,
+      "ari_topic_mean": 0.0492
+    },
+    {
+      "encoder": "monolingual",
+      "rep": "umap",
+      "method": "gmm",
+      "silhouette_mean": 0.4092,
+      "silhouette_sd": 0.0436,
+      "nmi_topic_mean": 0.1709,
+      "nmi_topic_sd": 0.0019,
+      "nmi_lang_mean": 0.6636,
+      "nmi_lang_sd": 0.0085,
+      "ari_topic_mean": 0.0408
+    },
+    {
+      "encoder": "monolingual",
+      "rep": "umap",
+      "method": "kmeans",
+      "silhouette_mean": 0.4532,
+      "silhouette_sd": 0.0437,
+      "nmi_topic_mean": 0.1685,
+      "nmi_topic_sd": 0.002,
+      "nmi_lang_mean": 0.6651,
+      "nmi_lang_sd": 0.0044,
+      "ari_topic_mean": 0.0412
+    },
+    {
+      "encoder": "multilingual",
+      "rep": "pca",
+      "method": "gmm",
+      "silhouette_mean": 0.0961,
+      "silhouette_sd": 0.004,
+      "nmi_topic_mean": 0.4123,
+      "nmi_topic_sd": 0.0062,
+      "nmi_lang_mean": 0.1129,
+      "nmi_lang_sd": 0.0015,
+      "ari_topic_mean": 0.1706
+    },
+    {
+      "encoder": "multilingual",
+      "rep": "pca",
+      "method": "kmeans",
+      "silhouette_mean": 0.1195,
+      "silhouette_sd": 0.0037,
+      "nmi_topic_mean": 0.4189,
+      "nmi_topic_sd": 0.0044,
+      "nmi_lang_mean": 0.12,
+      "nmi_lang_sd": 0.0019,
+      "ari_topic_mean": 0.205
+    },
+    {
+      "encoder": "multilingual",
+      "rep": "umap",
+      "method": "gmm",
+      "silhouette_mean": 0.5589,
+      "silhouette_sd": 0.0112,
+      "nmi_topic_mean": 0.452,
+      "nmi_topic_sd": 0.0047,
+      "nmi_lang_mean": 0.1134,
+      "nmi_lang_sd": 0.0072,
+      "ari_topic_mean": 0.2228
+    },
+    {
+      "encoder": "multilingual",
+      "rep": "umap",
+      "method": "kmeans",
+      "silhouette_mean": 0.5666,
+      "silhouette_sd": 0.0087,
+      "nmi_topic_mean": 0.4524,
+      "nmi_topic_sd": 0.003,
+      "nmi_lang_mean": 0.1155,
+      "nmi_lang_sd": 0.0057,
+      "ari_topic_mean": 0.2268
+    }
+  ],
+  "bootstrap_stability_ari": {
+    "multilingual/pca/kmeans": {
+      "mean": 0.702396763644056,
+      "sd": 0.03990110178542336,
+      "n": 20
+    },
+    "multilingual/pca/gmm": {
+      "mean": 0.4862909164234093,
+      "sd": 0.05258504723397367,
+      "n": 20
+    },
+    "multilingual/umap/kmeans": {
+      "mean": 0.8691151625384214,
+      "sd": 0.05342299622561303,
+      "n": 20
+    },
+    "multilingual/umap/gmm": {
+      "mean": 0.7867325927870301,
+      "sd": 0.03155769589677948,
+      "n": 20
+    },
+    "monolingual/pca/kmeans": {
+      "mean": 0.675058582491134,
+      "sd": 0.05473761427416057,
+      "n": 20
+    },
+    "monolingual/pca/gmm": {
+      "mean": 0.5917070955901282,
+      "sd": 0.036666372944407645,
+      "n": 20
+    },
+    "monolingual/umap/kmeans": {
+      "mean": 0.8393312732907973,
+      "sd": 0.06200455565570887,
+      "n": 20
+    },
+    "monolingual/umap/gmm": {
+      "mean": 0.7535816365825773,
+      "sd": 0.057447580937568105,
+      "n": 20
+    }
+  },
+  "profile_kinds": {
+    "multilingual": {
+      "topic": 26,
+      "LANGUAGE": 3,
+      "mixed": 1
+    },
+    "monolingual": {
+      "LANGUAGE": 29,
+      "mixed": 1
+    }
+  },
+  "null_model": {
+    "real": {
+      "silhouette_umap": 0.5778120160102844,
+      "silhouette_pca": 0.12356723845005035,
+      "stability_ari": 0.8691151625384214,
+      "nmi_topic": 0.45105114673059216
+    },
+    "column_permuted": {
+      "silhouette_umap": {
+        "mean": 0.16489677727222443,
+        "sd": 0.002641821688043262,
+        "n": 5
+      },
+      "silhouette_pca": {
+        "mean": 0.022763174399733542,
+        "sd": 0.0002780001993726405,
+        "n": 5
+      },
+      "stability_ari": {
+        "mean": 0.6316114303061173,
+        "sd": 0.05155558488492569,
+        "n": 5
+      },
+      "nmi_topic": {
+        "mean": 0.004088126644226839,
+        "sd": 0.0002911473245901273,
+        "n": 5
+      }
+    },
+    "gaussian_same_cov": {
+      "silhouette_umap": {
+        "mean": 0.15193536928660387,
+        "sd": 0.0042872063584360074,
+        "n": 5
+      },
+      "silhouette_pca": {
+        "mean": 0.021956173654711118,
+        "sd": 0.0003895847682320377,
+        "n": 5
+      },
+      "stability_ari": {
+        "mean": 0.5605922771810713,
+        "sd": 0.06340442359211522,
+        "n": 5
+      },
+      "nmi_topic": {
+        "mean": 0.004062707702178462,
+        "sd": 0.00031963343843051834,
+        "n": 5
+      }
+    }
+  }
+}

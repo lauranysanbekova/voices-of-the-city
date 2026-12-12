@@ -1,0 +1,23 @@
+{
+  "router_v1.joblib": {
+    "params": {
+      "version": "v1",
+      "alpha": 0.25,
+      "reweighing": true,
+      "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "n_train": 4800,
+      "train_lang_share": "{\"en\": 1.0, \"ru\": 0.3, \"tr\": 0.15, \"ar\": 0.1, \"sw\": 0.05}"
+    },
+    "metrics": {
+      "accuracy": 0.7064,
+      "accuracy_gap": 0.432,
+      "worst_language_accuracy": 0.416,
+      "equal_opportunity_gap": 0.5024220043476617,
+      "acc_ar": 0.684,
+      "acc_en": 0.848,
+      "acc_ru": 0.796,
+      "acc_sw": 0.416,
+      "acc_tr": 0.788
+    }
+  }
+}

@@ -1,0 +1,25 @@
+model,requested_topic,nearest_real_text,nearest_lang,nearest_topic,cosine_distance
+CVAE,calendar,mtumie fatma barua pepe kuhusu sherehe ya kazi kesho,sw,email,0.26
+CVAE,calendar,هل في زحمة سير اليوم,ar,transport,0.17
+CVAE,play,возобнови воспроизведение моей текущей аудиокниги,ru,play,0.172
+CVAE,play,хочу послушать подкаст,ru,play,0.111
+CVAE,qa,tafadhali nitengenezee orodha mpya,sw,lists,0.269
+CVAE,qa,включи какие нибудь карнатические песни,ru,play,0.435
+CVAE,email,ongeza sauti tafadhali,sw,audio,0.211
+CVAE,email,شوف email اليوم,ar,email,0.173
+CVAE,iot,lütfen veranda ışıklarımı kapat,tr,iot,0.305
+CVAE,iot,lütfen yarın sabah yediye alarm kur,tr,alarm,0.237
+CVAE,weather,hali ya hewa miami,sw,weather,0.179
+CVAE,weather,أفتح تطبيق الطقس,ar,weather,0.218
+CWGAN-GP,calendar,у меня есть адрес связного в контактах,ru,email,0.498
+CWGAN-GP,calendar,ты можешь поставить для меня будильник,ru,alarm,0.371
+CWGAN-GP,play,i need to set an alarm for next friday at noon,en,alarm,0.63
+CWGAN-GP,play,olly unahitaji kutafuta njia mbadala ya kwenda kwangu,sw,transport,0.412
+CWGAN-GP,qa,удали события календаря за эту неделю,ru,calendar,0.615
+CWGAN-GP,qa,أي فيلم توصي فيه الليلة,ar,recommendation,0.647
+CWGAN-GP,email,набери и-мейл даше эй что ты делаешь сегодня,ru,email,0.48
+CWGAN-GP,email,what's for today,en,calendar,0.308
+CWGAN-GP,iot,включи песню из любимых,ru,play,0.504
+CWGAN-GP,iot,покажи мне программы которые у меня есть сегодня,ru,calendar,0.643
+CWGAN-GP,weather,weka orodha,sw,lists,0.284
+CWGAN-GP,weather,bugün öğleden sonra üçten itibaren olan tüm randevularımı iptal et ve beni detaylı bilgilendir,tr,calendar,0.414
