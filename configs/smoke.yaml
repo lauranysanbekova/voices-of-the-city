@@ -1,0 +1,13 @@
+# Tiny offline configuration used by tests/CI: synthetic texts + hashing encoder.
+seed: 42
+n_runs: 2
+paths: {data: data/smoke, results: results_smoke, models: models_smoke, mlruns: mlruns}
+data: {source: smoke, languages: [en, ru, tr], n_ids_train: 300, n_ids_test: 120}
+embeddings: {multilingual: hash, monolingual: hash-word, batch_size: 64}
+stage1: {k_min: 3, k_max: 9, k_step: 2, pca_dim: 20, umap_dim: 5, umap_neighbors: 15,
+         silhouette_sample: 1000, n_bootstrap: 4, null_runs: 2}
+stage2: {latent_dim: 8, hidden: 64, epochs: 5, batch_size: 128, lr: 0.001, betas: [0.5, 1.0],
+         main_beta: 1.0, gan_steps: 60, gan_noise_dim: 16, gan_n_critic: 2, gan_lambda_gp: 10.0,
+         knn_k: 3, interpolation_steps: 5}
+stage3: {n_boot: 100, train_lang_share: {en: 1.0, ru: 0.3, tr: 0.15}, alphas: [0.0, 0.5, 1.0], short_words: 4}
+drift: {new_topic: cooking, new_topic_share: 0.3, n_windows: 5, psi_bins: 10}

@@ -1,0 +1,61 @@
+# Main configuration: real data (MASSIVE, 5 languages) + real sentence encoders.
+seed: 42
+n_runs: 5                      # every random result is repeated over 5 seeds (mean ± sd)
+
+paths:
+  data: data/processed
+  results: results
+  models: models
+  mlruns: mlruns
+
+data:
+  source: massive              # massive | csv | smoke
+  hf_dataset: mteb/amazon_massive_scenario
+  languages: [en, ru, tr, ar, sw]   # 3 scripts, high- and low-resource languages
+  n_ids_train: 3000            # parallel utterance ids sampled per split (x5 languages)
+  n_ids_test: 1000
+  csv_path: data/raw/messages.csv   # used only when source: csv (columns: text, lang, topic, split)
+
+embeddings:
+  multilingual: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  monolingual: sentence-transformers/all-MiniLM-L6-v2   # English-only baseline
+  batch_size: 64
+
+stage1:
+  k_min: 4
+  k_max: 30
+  k_step: 2
+  pca_dim: 50
+  umap_dim: 10
+  umap_neighbors: 15
+  silhouette_sample: 5000
+  n_bootstrap: 20
+  null_runs: 5
+
+stage2:
+  latent_dim: 16
+  hidden: 256
+  epochs: 60
+  batch_size: 256
+  lr: 0.001
+  betas: [0.1, 0.5, 1.0, 2.0, 4.0]
+  main_beta: 1.0
+  gan_steps: 4000
+  gan_noise_dim: 64
+  gan_n_critic: 5
+  gan_lambda_gp: 10.0
+  knn_k: 5
+  interpolation_steps: 7
+
+stage3:
+  n_boot: 1000
+  # Hotline reality: most labelled messages are in the majority language.
+  train_lang_share: {en: 1.0, ru: 0.3, tr: 0.15, ar: 0.1, sw: 0.05}
+  alphas: [0.0, 0.25, 0.5, 0.75, 1.0]
+  short_words: 4               # intersectional split: <= 4 words = short message
+
+drift:
+  new_topic: cooking
+  new_topic_share: 0.3
+  n_windows: 10
+  psi_bins: 10

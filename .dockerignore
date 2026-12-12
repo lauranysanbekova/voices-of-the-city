@@ -1,0 +1,8 @@
+data/
+results*/
+mlruns/
+notebooks/
+tests/
+.git/
+models_smoke/
+**/__pycache__
