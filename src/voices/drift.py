@@ -111,7 +111,8 @@ def run(cfg: dict) -> dict:
     X = load_embeddings(cfg, "multilingual")
     router = Router.load(current_model_path(cfg["paths"]["models"]))
     te = df[df.split == "test"]
-    ids = np.sort(te.id.unique())
+    # RANDOM split: MASSIVE ids are ordered by topic
+    ids = np.random.default_rng(seed).permutation(np.sort(te.id.unique()))
     half_a = te.id.isin(ids[: len(ids) // 2]).to_numpy()
     A, B = te[half_a], te[~half_a]
     XA, XB = X[A.index], X[B.index]

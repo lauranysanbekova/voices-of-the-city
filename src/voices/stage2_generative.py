@@ -155,10 +155,12 @@ def run(cfg: dict) -> dict:
             S = M.cvae_sample(vae, ytr, sd)
             row = evaluate_synthetic(f"CVAE(beta={beta})", S, ytr, ctx, sd)
             # how much LANGUAGE is left in the latent once the TOPIC is given as condition?
-            half = len(ev["mu"]) // 2          # rows are sorted by id -> halves share no utterance
-            lang_te = df.lang[te].to_numpy()
-            probe_acc = LogisticRegression(max_iter=1000).fit(ev["mu"][:half], lang_te[:half]) \
-                .score(ev["mu"][half:], lang_te[half:])
+            # random split by utterance id -> halves share no utterance and have the same topic mix
+            lang_te, id_te = df.lang[te].to_numpy(), df.id[te].to_numpy()
+            ids_a = np.random.default_rng(seed).permutation(np.unique(id_te))[: len(np.unique(id_te)) // 2]
+            ha = np.isin(id_te, ids_a)
+            probe_acc = LogisticRegression(max_iter=1000).fit(ev["mu"][ha], lang_te[ha]) \
+                .score(ev["mu"][~ha], lang_te[~ha])
             row.update(beta=beta, recon_mse=ev["recon_mse"], kl=ev["kl"], active_units=ev["active_units"],
                        latent_lang_probe_acc=float(probe_acc))
             rows.append(row)

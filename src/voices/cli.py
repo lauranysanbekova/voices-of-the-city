@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import warnings
 from pathlib import Path
 
 from .utils import load_config
@@ -42,6 +43,8 @@ def run_step(step: str, cfg: dict) -> None:
 
 
 def main(argv=None) -> None:
+    warnings.filterwarnings("ignore", category=FutureWarning)
+    warnings.filterwarnings("ignore", message=".*n_jobs value.*")
     ap = argparse.ArgumentParser(prog="voices")
     ap.add_argument("step", choices=STEPS + ["all", "rollback", "models"])
     ap.add_argument("--config", default="configs/config.yaml")

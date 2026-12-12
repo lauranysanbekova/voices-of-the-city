@@ -1,229 +1,229 @@
 {
   "model_version": "v1",
   "control": {
-    "psi_confidence": 0.03158548889159708,
-    "psi_pc1": 0.08700589468733262,
-    "psi_topic_mix": 1.5032344827110318,
-    "psi_language_mix": 0.008383740884776841,
+    "psi_confidence": 0.027059278372897743,
+    "psi_pc1": 0.004106115809897146,
+    "psi_topic_mix": 0.08341027367294372,
+    "psi_language_mix": 0.0015913590497858474,
     "ks_confidence": {
-      "statistic": 0.059599995613098145,
-      "p_value": 0.0002772090374492109
+      "statistic": 0.04240000247955322,
+      "p_value": 0.022332724183797836
     },
     "ks_pc1": {
-      "statistic": 0.07919999957084656,
-      "p_value": 3.0536975259565224e-07
+      "statistic": 0.01639997959136963,
+      "p_value": 0.8899068832397461
     },
-    "mean_confidence": 0.5869059562683105,
-    "share_low_confidence": 0.414,
-    "alert": true,
-    "accuracy": 0.694
+    "mean_confidence": 0.5958589315414429,
+    "share_low_confidence": 0.412,
+    "alert": false,
+    "accuracy": 0.7
   },
   "new_topic": {
-    "psi_confidence": 0.036369938822761544,
-    "psi_pc1": 0.09942024024449568,
-    "psi_topic_mix": 1.8697403559941441,
-    "psi_language_mix": 0.008005759282806826,
+    "psi_confidence": 0.010586410124810647,
+    "psi_pc1": 0.002683988258451957,
+    "psi_topic_mix": 0.08898080763769026,
+    "psi_language_mix": 0.0028396143752588074,
     "ks_confidence": {
-      "statistic": 0.06014752388000488,
-      "p_value": 0.00024827441666275263
+      "statistic": 0.03282886743545532,
+      "p_value": 0.1365889310836792
     },
     "ks_pc1": {
-      "statistic": 0.08317048847675323,
-      "p_value": 6.93588546596402e-08
+      "statistic": 0.01603299379348755,
+      "p_value": 0.902468740940094
     },
-    "mean_confidence": 0.6696641445159912,
-    "share_low_confidence": 0.3228,
-    "alert": true,
+    "mean_confidence": 0.6747957468032837,
+    "share_low_confidence": 0.3248,
+    "alert": false,
     "topic": "cooking",
-    "share_of_stream": 0.022,
-    "mean_conf_on_new_topic": 0.39172419905662537,
-    "mean_conf_on_known_topics": 0.6759163737297058
+    "share_of_stream": 0.016,
+    "mean_conf_on_new_topic": 0.39550837874412537,
+    "mean_conf_on_known_topics": 0.6793369650840759
   },
   "slang_timeline": [
     {
       "window": 0,
       "slang_share": 0.0,
-      "psi_confidence": 0.03158548889159708,
-      "psi_pc1": 0.08700589468733262,
-      "psi_topic_mix": 1.5032344827110318,
-      "psi_language_mix": 0.008383740884776841,
-      "mean_confidence": 0.5869059562683105,
-      "share_low_confidence": 0.414,
-      "alert": true,
-      "ks_pc1_p": 3.0536975259565224e-07,
-      "accuracy": 0.694
+      "psi_confidence": 0.027059278372897743,
+      "psi_pc1": 0.004106115809897146,
+      "psi_topic_mix": 0.08341027367294372,
+      "psi_language_mix": 0.0015913590497858474,
+      "mean_confidence": 0.5958589315414429,
+      "share_low_confidence": 0.412,
+      "alert": false,
+      "ks_pc1_p": 0.8899068832397461,
+      "accuracy": 0.7
     },
     {
       "window": 1,
       "slang_share": 0.1111111111111111,
-      "psi_confidence": 0.04362214260759986,
-      "psi_pc1": 0.10602433981722505,
-      "psi_topic_mix": 1.4165464601433049,
-      "psi_language_mix": 0.006702973918954991,
-      "mean_confidence": 0.5702168941497803,
-      "share_low_confidence": 0.44,
-      "alert": true,
-      "ks_pc1_p": 2.617441374752616e-09,
-      "accuracy": 0.6696
+      "psi_confidence": 0.03724974231115024,
+      "psi_pc1": 0.008168280860751827,
+      "psi_topic_mix": 0.08359663618405384,
+      "psi_language_mix": 0.009682876144240259,
+      "mean_confidence": 0.5835429430007935,
+      "share_low_confidence": 0.4296,
+      "alert": false,
+      "ks_pc1_p": 0.04290880635380745,
+      "accuracy": 0.6792
     },
     {
       "window": 2,
       "slang_share": 0.2222222222222222,
-      "psi_confidence": 0.05984246962763856,
-      "psi_pc1": 0.13769565777700182,
-      "psi_topic_mix": 1.3588752788742156,
-      "psi_language_mix": 0.020251865487881777,
-      "mean_confidence": 0.5545097589492798,
-      "share_low_confidence": 0.4676,
-      "alert": true,
-      "ks_pc1_p": 7.295273699102055e-15,
-      "accuracy": 0.656
+      "psi_confidence": 0.0452861317229717,
+      "psi_pc1": 0.022415192846803482,
+      "psi_topic_mix": 0.08503021355821178,
+      "psi_language_mix": 0.02172623405841193,
+      "mean_confidence": 0.5661962628364563,
+      "share_low_confidence": 0.4612,
+      "alert": false,
+      "ks_pc1_p": 2.484876495145727e-05,
+      "accuracy": 0.6652
     },
     {
       "window": 3,
       "slang_share": 0.3333333333333333,
-      "psi_confidence": 0.09257995307890743,
-      "psi_pc1": 0.16598563844398936,
-      "psi_topic_mix": 1.431663492983521,
-      "psi_language_mix": 0.03974337528832549,
-      "mean_confidence": 0.5393967032432556,
-      "share_low_confidence": 0.4912,
-      "alert": true,
-      "ks_pc1_p": 2.763908300417477e-21,
-      "accuracy": 0.6396
+      "psi_confidence": 0.05678227488841978,
+      "psi_pc1": 0.054389305577588545,
+      "psi_topic_mix": 0.08193922199913393,
+      "psi_language_mix": 0.04648587904848706,
+      "mean_confidence": 0.5501992106437683,
+      "share_low_confidence": 0.4868,
+      "alert": false,
+      "ks_pc1_p": 7.865061683529073e-13,
+      "accuracy": 0.6428
     },
     {
       "window": 4,
       "slang_share": 0.4444444444444444,
-      "psi_confidence": 0.11803106667142378,
-      "psi_pc1": 0.20861291858881673,
-      "psi_topic_mix": 1.3082251559144256,
-      "psi_language_mix": 0.06344629146743058,
-      "mean_confidence": 0.5278154611587524,
-      "share_low_confidence": 0.5044,
-      "alert": true,
-      "ks_pc1_p": 4.8362433084355524e-30,
-      "accuracy": 0.6216
+      "psi_confidence": 0.07555809454359212,
+      "psi_pc1": 0.07730386932963289,
+      "psi_topic_mix": 0.0926777255763326,
+      "psi_language_mix": 0.06877000126467328,
+      "mean_confidence": 0.541979968547821,
+      "share_low_confidence": 0.4984,
+      "alert": false,
+      "ks_pc1_p": 6.065161551713186e-17,
+      "accuracy": 0.6312
     },
     {
       "window": 5,
       "slang_share": 0.5555555555555556,
-      "psi_confidence": 0.17604624480227304,
-      "psi_pc1": 0.28483244977110106,
-      "psi_topic_mix": 1.2376380637486948,
-      "psi_language_mix": 0.11528342957952152,
-      "mean_confidence": 0.5084502100944519,
-      "share_low_confidence": 0.5296,
-      "alert": true,
-      "ks_pc1_p": 0.0,
-      "accuracy": 0.602
+      "psi_confidence": 0.1132499092732699,
+      "psi_pc1": 0.14592985032097777,
+      "psi_topic_mix": 0.10748169356135014,
+      "psi_language_mix": 0.12201712888141698,
+      "mean_confidence": 0.5223573446273804,
+      "share_low_confidence": 0.5248,
+      "alert": false,
+      "ks_pc1_p": 2.4827390488802177e-30,
+      "accuracy": 0.6016
     },
     {
       "window": 6,
       "slang_share": 0.6666666666666666,
-      "psi_confidence": 0.2182847080078106,
-      "psi_pc1": 0.32027145433307364,
-      "psi_topic_mix": 1.1892235750134679,
-      "psi_language_mix": 0.13901209924375127,
-      "mean_confidence": 0.4937366247177124,
-      "share_low_confidence": 0.5612,
-      "alert": true,
-      "ks_pc1_p": 0.0,
-      "accuracy": 0.5808
+      "psi_confidence": 0.1371738613289362,
+      "psi_pc1": 0.19367353535892706,
+      "psi_topic_mix": 0.12361023611698743,
+      "psi_language_mix": 0.18314713679196773,
+      "mean_confidence": 0.5121806859970093,
+      "share_low_confidence": 0.5404,
+      "alert": false,
+      "ks_pc1_p": 1.5982509634856701e-40,
+      "accuracy": 0.586
     },
     {
       "window": 7,
       "slang_share": 0.7777777777777778,
-      "psi_confidence": 0.25992601424225414,
-      "psi_pc1": 0.4285866343382024,
-      "psi_topic_mix": 1.165076910541704,
-      "psi_language_mix": 0.21098063763043576,
-      "mean_confidence": 0.4789523482322693,
-      "share_low_confidence": 0.5872,
+      "psi_confidence": 0.17099994288424974,
+      "psi_pc1": 0.25832658353817045,
+      "psi_topic_mix": 0.13801032049226153,
+      "psi_language_mix": 0.235947661086029,
+      "mean_confidence": 0.498945415019989,
+      "share_low_confidence": 0.5672,
       "alert": true,
       "ks_pc1_p": 0.0,
-      "accuracy": 0.562
+      "accuracy": 0.576
     },
     {
       "window": 8,
       "slang_share": 0.8888888888888888,
-      "psi_confidence": 0.3447443300700154,
-      "psi_pc1": 0.5399172023626173,
-      "psi_topic_mix": 1.2234220740031752,
-      "psi_language_mix": 0.28053627452414026,
-      "mean_confidence": 0.4616847634315491,
-      "share_low_confidence": 0.6116,
+      "psi_confidence": 0.23324595457170133,
+      "psi_pc1": 0.37366757306354226,
+      "psi_topic_mix": 0.16269738029335307,
+      "psi_language_mix": 0.30594816054756435,
+      "mean_confidence": 0.47930145263671875,
+      "share_low_confidence": 0.5972,
       "alert": true,
       "ks_pc1_p": 0.0,
-      "accuracy": 0.5368
+      "accuracy": 0.5492
     },
     {
       "window": 9,
       "slang_share": 1.0,
-      "psi_confidence": 0.41228492035912817,
-      "psi_pc1": 0.6463532537281208,
-      "psi_topic_mix": 1.1784684435441108,
-      "psi_language_mix": 0.3446998348368796,
-      "mean_confidence": 0.4473561942577362,
-      "share_low_confidence": 0.6344,
+      "psi_confidence": 0.27585312472342743,
+      "psi_pc1": 0.4789405376475633,
+      "psi_topic_mix": 0.17774242199078052,
+      "psi_language_mix": 0.3921434989813698,
+      "mean_confidence": 0.4663964807987213,
+      "share_low_confidence": 0.6164,
       "alert": true,
       "ks_pc1_p": 0.0,
-      "accuracy": 0.5208
+      "accuracy": 0.5328
     }
   ],
   "slang_examples": [
     {
-      "original": "وريني اللون الخافت",
-      "slang": "وريني rn اللون الخافت plz"
+      "original": "أبغا وصفة تشمل مكونات الموجودة في ورقة الطلبات",
+      "slang": "أبغا وصفة تشمل مكونات الموجودة في asap ورقة الطلبات"
     },
     {
-      "original": "воспроизведи мою любимую песню прошлого года",
-      "slang": "vsprzvdi moyu lybmyu ?? psnyu prshlgo srsly goda"
+      "original": "перечисли все события на сегодня в моём городе",
+      "slang": "perechisli vse sbytya na segodnya v moem asap pls grde"
     },
     {
-      "original": "kurban dan herhangi bir şarkı çal",
-      "slang": "kurban dan herhangi bir şarkı asap çal"
+      "original": "bana biraz kahve yapabilir misin olly",
+      "slang": "bana biraz kahve yapabilir misin olly lol"
     },
     {
-      "original": "how many hours distance is between my location and new york",
-      "slang": "how many hours distance is btwn my location and rn new 😅 york"
+      "original": "reply to email",
+      "slang": "reply to rn email"
     },
     {
-      "original": "nionyeshe hali ya hewa ya siku ya kesho katika eneo hili",
-      "slang": "nnyshe hali lol ya hewa ya siku ya kesho ?? ktka eneo hili"
+      "original": "nisomee habari za kimataifa za karibuni",
+      "slang": "nisomee habari za kimataifa za krbni lol"
     },
     {
-      "original": "ذكرني اطبع المستندات الصباح يوم الثلوث",
-      "slang": "pls ذكرني اطبع المستندات الصباح rn يوم الثلوث"
+      "original": "ارفع الإضاءة",
+      "slang": "lol ارفع lol الإضاءة"
     },
     {
-      "original": "розовый это то что нам надо",
-      "slang": "rzvyi 😅 eto to chto nam ?? nado"
+      "original": "мне взять солнечные очки",
+      "slang": "mne bro lol vzyat slnchnye ochki"
     },
     {
-      "original": "toplantımı yeniden ayarlayabilir misin",
-      "slang": "tplntımı yeniden pls ayarlayabilir pls misin"
+      "original": "benim cumartesi günü doktorum ile olan randevumu kaldır lütfen",
+      "slang": "benim cumartesi pls günü doktorum ile olan rndvmu kaldır lütfen"
     }
   ],
-  "slang_first_alert_window": 0,
+  "slang_first_alert_window": 7,
   "concept_drift": {
-    "psi_confidence": 0.03158548889159708,
-    "psi_pc1": 0.08700589468733262,
-    "psi_topic_mix": 1.5032344827110318,
-    "psi_language_mix": 0.008383740884776841,
+    "psi_confidence": 0.027059278372897743,
+    "psi_pc1": 0.004106115809897146,
+    "psi_topic_mix": 0.08341027367294372,
+    "psi_language_mix": 0.0015913590497858474,
     "ks_confidence": {
-      "statistic": 0.059599995613098145,
-      "p_value": 0.0002772090374492109
+      "statistic": 0.04240000247955322,
+      "p_value": 0.022332724183797836
     },
     "ks_pc1": {
-      "statistic": 0.07919999957084656,
-      "p_value": 3.0536975259565224e-07
+      "statistic": 0.01639997959136963,
+      "p_value": 0.8899068832397461
     },
-    "mean_confidence": 0.5869059562683105,
-    "share_low_confidence": 0.414,
-    "alert": true,
+    "mean_confidence": 0.5958589315414429,
+    "share_low_confidence": 0.412,
+    "alert": false,
     "relabelled": "calendar -> play",
-    "accuracy_old_labels": 0.694,
-    "accuracy_new_labels": 0.5032
+    "accuracy_old_labels": 0.7,
+    "accuracy_new_labels": 0.6184
   }
 }
